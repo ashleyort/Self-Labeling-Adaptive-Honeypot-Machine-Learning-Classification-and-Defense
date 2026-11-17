@@ -1,0 +1,2 @@
+# Self-Labeling-Adaptive-Honeypot-Machine-Learning-Classification-and-Defense
+self-training AI cybersecurity defense system designed to reduce the time and resources needed to manually label training data. The system uses a honeypot containing safe and confidential decoy data, an attacker model that launches simulated attacks, and a defensive machine-learning model that classifies activity as safe or malicious.
